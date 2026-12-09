@@ -36,4 +36,4 @@ Untuk membuka lembar kerja eksperimen secara interaktif, jalankan `jupyter noteb
 
 ## Lisensi
 
-Dirilis di bawah lisensi MIT. Lihat berkas `LICENSE` (`Copyright (c) 2026 Fauzan Aidil Luthfi`).
+Proyek ini menggunakan [Apache License 2.0](LICENSE).
