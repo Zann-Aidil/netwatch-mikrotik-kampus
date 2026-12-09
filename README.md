@@ -36,4 +36,4 @@ Untuk membuka lembar kerja eksperimen secara interaktif, jalankan `jupyter noteb
 
 ## Lisensi
 
-Proyek ini menggunakan [Apache License 2.0](LICENSE).
+Proyek ini menggunakan [BSD 3-Clause "New" or "Revised" License](LICENSE).
